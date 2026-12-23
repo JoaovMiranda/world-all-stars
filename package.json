@@ -51,10 +51,10 @@
     "collect:bg": "caffeinate -i nohup pnpm ingest collect --update --priority > data/review/collect.log 2>&1 &"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.6",
-    "jscpd": "5.4.3",
-    "knip": "6.44.2",
-    "turbo": "2.11.10",
-    "typescript": "7.0.2"
+    "@biomejs/biome": "2.6.11",
+    "jscpd": "5.4.4",
+    "knip": "6.57.0",
+    "turbo": "2.11.17",
+    "typescript": "7.1.2"
   }
 }
